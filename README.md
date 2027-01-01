@@ -136,7 +136,7 @@ I enjoy building practical small projects, taking notes, and sharing my learning
 
 <p>
 <code>Flutter</code> <code>Tools</code><br/>
-<code>Ollama</code> <code>Open Source</code>
+<code>Blog</code> <code>Open Source</code>
 </p>
 
 </td>
@@ -261,58 +261,33 @@ I enjoy building practical small projects, taking notes, and sharing my learning
 </td>
 <td width="50%" valign="top">
 
-<h2>📖 <a href="https://github.com/abnb250/-Reading-notes">Reading Notes</a></h2>
+<h2>📖 <a href="https://github.com/abnb250/Blog-Archive">Blog-Archive</a></h2>
 
 <p>
-<b>读书笔记 · 大学阅读 · 持续更新</b>
+<b>个人博客存档 · 博客文章入口</b>
 </p>
 
 <p>
-记录大学生涯看书时的笔记，目前仍在慢慢搬运和更新。
+我的个人博客存档：收录博客文章，并提供算竞之路、基础知识、Agent 之路等主题入口。
 </p>
 
 <p>
-  <a href="https://github.com/abnb250/-Reading-notes">
+  <a href="https://github.com/abnb250/Blog-Archive">
     <img src="https://img.shields.io/badge/Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-<pre><code>Reading Notes
-├─ 大学阅读记录
-├─ 读书笔记
-├─ 知识整理
-└─ 持续更新</code></pre>
+<pre><code>Blog-Archive
+├─ 个人博客存档
+├─ 文章分类与入口
+├─ 算竞 / 基础知识 / Agent 之路
+└─ 同步博客内容</code></pre>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
-
-<h2>🦐 <a href="https://github.com/abnb250/-OpenClaw_Road">OpenClaw Road</a></h2>
-
-<p>
-<b>OpenClaw · Ollama · 本地部署探索</b>
-</p>
-
-<p>
-使用 OpenClaw + Ollama 进行本地部署，目前仍在探索中。
-</p>
-
-<p>
-  <a href="https://github.com/abnb250/-OpenClaw_Road">
-    <img src="https://img.shields.io/badge/Repository-0F172A?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<pre><code>OpenClaw Road
-├─ OpenClaw
-├─ Ollama 本地部署
-├─ 探索记录
-└─ 持续实验</code></pre>
-
-</td>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
 <h2>🔥 More Coming Soon</h2>
 
@@ -378,8 +353,7 @@ I enjoy building practical small projects, taking notes, and sharing my learning
 <ul>
 <li><a href="https://github.com/abnb250/cpp-reactor-server">cpp-reactor-server</a></li>
 <li><a href="https://github.com/abnb250/To-do-software">To-do Software</a></li>
-<li><a href="https://github.com/abnb250/-Reading-notes">Reading Notes</a></li>
-<li><a href="https://github.com/abnb250/-OpenClaw_Road">OpenClaw Road</a></li>
+<li><a href="https://github.com/abnb250/Blog-Archive">Blog-Archive</a></li>
 </ul>
 
 ---
@@ -418,7 +392,7 @@ I enjoy building practical small projects, taking notes, and sharing my learning
 │
 └─ Content
    ├─ Blog Writing
-   ├─ Reading Notes
+   ├─ Reading & Notes
    ├─ Project Documentation
    └─ Open Source Learning</code></pre>
 
